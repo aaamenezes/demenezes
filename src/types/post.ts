@@ -40,52 +40,73 @@ type DatoRecord<
   Fields,
 > = StructuredTextGraphQlResponseRecord & { __typename: TypeName } & Fields;
 
+type DatoImageRecord = DatoRecord<
+  'ImageRecord',
+  {
+    image: {
+      alt: string;
+      caption: string;
+      width: number;
+      height: number;
+      responsiveImage: { src: string };
+    };
+  }
+>;
+
+type DatoExternalVideoRecord = DatoRecord<
+  'ExternalVideoRecord',
+  { video: { title: string; providerUid: string } }
+>;
+
+type DatoVideoRecord = DatoRecord<
+  'VideoRecord',
+  { video: { url: string; alt: string } }
+>;
+
+type DatoTableRecord = DatoRecord<
+  'TableRecord',
+  { caption: string; tableSummary: string; table: string }
+>;
+
+type DatoTextBoxRecord = DatoRecord<
+  'TextBoxRecord',
+  { textBoxContent: StructuredTextGraphQlResponse<DatoBlock> }
+>;
+
+type DatoBlockquoteRecord = DatoRecord<
+  'BlockquoteRecord',
+  {
+    quoteContent: StructuredTextGraphQlResponse<DatoBlock>;
+    author: string;
+    source: string;
+  }
+>;
+type DatoTweetRecord = DatoRecord<
+  'TweetRecord',
+  { tweetEmbedCodeblock: string }
+>;
+
+type DatoQuizRecord = DatoRecord<
+  'QuizRecord',
+  {
+    question: string;
+    alternativeOne: string;
+    alternativeTwo: string;
+    alternativeThree: string;
+    alternativeFour: string;
+    correctAlternativeIndex: number;
+  }
+>;
+
 export type DatoBlock =
-  | DatoRecord<
-      'ImageRecord',
-      {
-        image: {
-          alt: string;
-          caption: string;
-          width: number;
-          height: number;
-          responsiveImage: { src: string };
-        };
-      }
-    >
-  | DatoRecord<
-      'ExternalVideoRecord',
-      { video: { title: string; providerUid: string } }
-    >
-  | DatoRecord<'VideoRecord', { video: { url: string; alt: string } }>
-  | DatoRecord<
-      'TableRecord',
-      { caption: string; tableSummary: string; table: string }
-    >
-  | DatoRecord<
-      'TextBoxRecord',
-      { textBoxContent: StructuredTextGraphQlResponse<DatoBlock> }
-    >
-  | DatoRecord<
-      'BlockquoteRecord',
-      {
-        quoteContent: StructuredTextGraphQlResponse<DatoBlock>;
-        author: string;
-        source: string;
-      }
-    >
-  | DatoRecord<'TweetRecord', { tweetEmbedCodeblock: string }>
-  | DatoRecord<
-      'QuizRecord',
-      {
-        question: string;
-        alternativeOne: string;
-        alternativeTwo: string;
-        alternativeThree: string;
-        alternativeFour: string;
-        correctAlternativeIndex: number;
-      }
-    >;
+  | DatoImageRecord
+  | DatoExternalVideoRecord
+  | DatoVideoRecord
+  | DatoTableRecord
+  | DatoTextBoxRecord
+  | DatoBlockquoteRecord
+  | DatoTweetRecord
+  | DatoQuizRecord;
 
 export type PostSummaryProps = Pick<
   PostProps['data']['post'],
@@ -105,5 +126,5 @@ export type PostSummaryProps = Pick<
  *   _updatedAt?: string
  * }
  */
-export type SitemapItem = Pick<PostSummaryProps, 'slug'> &
-  Partial<Pick<PostSummaryProps, '_updatedAt'>>;
+// type SitemapItem = Pick<PostProps['data']['post'], 'slug'> &
+//   Partial<Pick<PostProps['data']['post'], '_updatedAt'>>;
