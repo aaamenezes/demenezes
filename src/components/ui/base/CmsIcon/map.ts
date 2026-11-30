@@ -24,7 +24,3 @@ export const map: Record<CmsIconName, LucideIcon> = {
   terminal: Terminal,
   wrench: Wrench,
 };
-
-export function isCmsIconName(name: string): name is CmsIconName {
-  return name in map;
-}
