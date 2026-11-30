@@ -99,18 +99,18 @@ export type PageName =
   | 'references'
   | 'style-guide';
 
-export type PageUrl =
-  | '/'
-  | '/page/[page]'
-  | '/posts/[slug]'
-  | '/about'
-  | '/contact'
-  | '/references'
-  | '/style-guide';
+// type PageUrl =
+//   | '/'
+//   | '/page/[page]'
+//   | '/posts/[slug]'
+//   | '/about'
+//   | '/contact'
+//   | '/references'
+//   | '/style-guide';
 
-export interface PageProps {
-  pageTitle: PageName;
-  url: PageUrl;
-  keywords: string[];
-  description: string;
-}
+// export interface PageProps {
+//   pageTitle: PageName;
+//   url: PageUrl;
+//   keywords: string[];
+//   description: string;
+// }
