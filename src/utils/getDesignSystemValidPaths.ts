@@ -1,4 +1,4 @@
-import { componentsByLevelMap } from '@/components/ui/template/StyleGuide/data';
+import { componentsByLevelMap } from '@/data/styleGuideComponentsMap';
 import { entriesOf, keysOf } from './object';
 
 export function getDesignSystemValidPaths() {

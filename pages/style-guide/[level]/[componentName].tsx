@@ -1,8 +1,5 @@
 import StyleGuideScreen from '@/components/ui/template/StyleGuide';
-import {
-  componentsByLevelMap,
-  levels,
-} from '@/components/ui/template/StyleGuide/data';
+import { componentsByLevelMap, levels } from '@/data/styleGuideComponentsMap';
 import { type Level } from '@/components/ui/template/StyleGuide/types';
 import { getStoriesLayout } from '@/layouts/getLayouts';
 import { getDesignSystemValidPaths } from '@/utils/getDesignSystemValidPaths';

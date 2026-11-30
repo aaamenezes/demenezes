@@ -34,7 +34,10 @@ import PostHeaderStory from '@/components/ui/section/PostHeader/story';
 import PostsWrapperStory from '@/components/ui/section/PostsWrapper/story';
 import RelatedPostsStory from '@/components/ui/section/RelatedPosts/story';
 import { keysOf } from '@/utils/object';
-import type { ComponentsMapProps, Level } from './types';
+import type {
+  ComponentsMapProps,
+  Level,
+} from '../components/ui/template/StyleGuide/types';
 
 export const componentsByLevelMap: ComponentsMapProps = {
   base: {
