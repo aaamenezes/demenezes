@@ -11,7 +11,9 @@ export default function RelatedPosts({
   if (relatedPosts.length === 0) return <></>;
 
   const relatedPostsElements = relatedPosts.map(post => (
-    <PostCard key={post.title} post={post} isCompact />
+    <Grid.Item key={post.title}>
+      <PostCard post={post} isCompact />
+    </Grid.Item>
   ));
 
   return (
