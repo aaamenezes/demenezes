@@ -5,6 +5,10 @@ import type { CSSProperties } from 'react';
 import { GridContext } from '../context';
 import styles from './styles.module.css';
 import type { GridProps } from './types';
+import {
+  DEFAULT_COLUMNS_VALUES_BY_BREAKPOINT,
+  DEFAULT_GAP_BY_BREAKPOINT,
+} from './constants';
 
 function Root({
   children,
@@ -15,28 +19,12 @@ function Root({
   as: Tag = 'div',
 }: GridProps) {
   const columnsValuesByBreakpoint = fillValuesByBreakpoint(
-    {
-      xs: 1,
-      sm: 1,
-      md: 1,
-      lg: 2,
-      xl: 3,
-      xxl: 4,
-      xxxl: 5,
-    },
+    DEFAULT_COLUMNS_VALUES_BY_BREAKPOINT,
     columns
   );
 
   const gapByBreakpoint: GapByBreakpoint = fillValuesByBreakpoint(
-    {
-      xs: 'xs',
-      sm: 'sm',
-      md: 'md',
-      lg: 'lg',
-      xl: 'xl',
-      xxl: 'xxl',
-      xxxl: 'xxxl',
-    },
+    DEFAULT_GAP_BY_BREAKPOINT,
     gap
   );
 
