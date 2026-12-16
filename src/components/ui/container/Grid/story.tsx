@@ -7,16 +7,48 @@ export default function GridStory() {
     <>
       <Section heading="Colunas responsivas">
         <Grid columns={{ xs: 1, md: 2, lg: 3 }}>
-          <Button>Item 1</Button>
-          <Button>Item 2</Button>
-          <Button>Item 3</Button>
+          <Grid.Item>
+            <Button>Item 1</Button>
+          </Grid.Item>
+          <Grid.Item>
+            <Button>Item 2</Button>
+          </Grid.Item>
+          <Grid.Item>
+            <Button>Item 3</Button>
+          </Grid.Item>
         </Grid>
       </Section>
       <Section heading="Largura mínima dos itens">
         <Grid minColumnWidth={300} gap="md">
-          <Button>Item 1</Button>
-          <Button>Item 2</Button>
-          <Button>Item 3</Button>
+          <Grid.Item>
+            <Button>Item 1</Button>
+          </Grid.Item>
+          <Grid.Item>
+            <Button>Item 2</Button>
+          </Grid.Item>
+          <Grid.Item>
+            <Button>Item 3</Button>
+          </Grid.Item>
+        </Grid>
+      </Section>
+      <Section heading="Lista: ul e li">
+        <Grid as="ul" columns={{ xs: 1, md: 2 }}>
+          <Grid.Item>
+            <Button>Item 1</Button>
+          </Grid.Item>
+          <Grid.Item>
+            <Button>Item 2</Button>
+          </Grid.Item>
+        </Grid>
+      </Section>
+      <Section heading="Div e itens div">
+        <Grid as="div" columns={{ xs: 1, md: 2 }}>
+          <Grid.Item>
+            <Button>Item 1</Button>
+          </Grid.Item>
+          <Grid.Item>
+            <Button>Item 2</Button>
+          </Grid.Item>
         </Grid>
       </Section>
     </>

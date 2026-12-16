@@ -12,44 +12,42 @@ export default function AboutCategories({
   const categoryItemsElement = categoryItems.map(
     ({ categoryItemIcon, categoryItemTitle, categoryItemDescription }) => {
       return (
-        <Wrapper
-          as="li"
-          padding="none"
-          direction="column"
-          alignItems="center"
-          gap="md"
-          key={categoryItemTitle}
-        >
+        <Grid.Item key={categoryItemTitle}>
           <Wrapper
-            direction="row"
-            justifyContent="center"
-            alignItems="center"
-            gap="sm"
             padding="none"
+            direction="column"
+            alignItems="center"
+            gap="md"
           >
-            <CmsIcon name={categoryItemIcon} size={18} />
-            <Heading level={3} size="lg">
-              <Text as="span" inheritTypographyStyles>
-                {categoryItemTitle}
-              </Text>
-            </Heading>
+            <Wrapper
+              direction="row"
+              justifyContent="center"
+              alignItems="center"
+              gap="sm"
+              padding="none"
+            >
+              <CmsIcon name={categoryItemIcon} size={18} />
+              <Heading level={3} size="lg">
+                <Text as="span" inheritTypographyStyles>
+                  {categoryItemTitle}
+                </Text>
+              </Heading>
+            </Wrapper>
+            <Text>{categoryItemDescription}</Text>
           </Wrapper>
-          <Text>{categoryItemDescription}</Text>
-        </Wrapper>
+        </Grid.Item>
       );
     }
   );
   return (
-    <Wrapper as="section">
-      <Wrapper width="xxl" as="header" direction="column" gap="lg">
-        <Heading>{categoriesHeading}</Heading>
-        <Grid
-          columns={{ xs: 1, sm: 2, md: 2, lg: 2, xl: 3, xxl: 3, xxxl: 3 }}
-          as="ul"
-        >
-          {categoryItemsElement}
-        </Grid>
-      </Wrapper>
+    <Wrapper as="section" width="md" gap="lg">
+      <Heading>{categoriesHeading}</Heading>
+      <Grid
+        columns={{ xs: 1, sm: 2, md: 2, lg: 2, xl: 3, xxl: 3, xxxl: 3 }}
+        as="ul"
+      >
+        {categoryItemsElement}
+      </Grid>
     </Wrapper>
   );
 }
