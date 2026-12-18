@@ -126,5 +126,5 @@ export type PostSummaryProps = Pick<
  *   _updatedAt?: string
  * }
  */
-// type SitemapItem = Pick<PostProps['data']['post'], 'slug'> &
-//   Partial<Pick<PostProps['data']['post'], '_updatedAt'>>;
+export type SitemapItem = Pick<PostProps['data']['post'], 'slug'> &
+  Partial<Pick<PostProps['data']['post'], '_updatedAt'>>;

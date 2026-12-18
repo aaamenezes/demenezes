@@ -1,4 +1,4 @@
-import type { DatoBlock } from '@/types';
+import type { DatoBlock } from '@/types/post';
 import type { StructuredTextGraphQlResponse } from 'react-datocms';
 
 export interface TextBoxProps {

@@ -1,5 +1,5 @@
 import Section from '@/components/styleGuide/Section';
-import type { PostSummaryProps } from '@/types';
+import type { PostSummaryProps } from '@/types/post';
 import RelatedPosts from '.';
 
 export default function RelatedPostsStory() {
