@@ -3,7 +3,7 @@ import HomeScreen from '@/components/ui/template/Home';
 import settings from '@/data/settings.json';
 import { getContent } from '@/external/datoCMS';
 import { getBlogLayout } from '@/layouts/getLayouts';
-import type { PostSummaryProps } from '@/types';
+import type { PostSummaryProps } from '@/types/post';
 import { getPaginationInfos } from '@/utils/getPaginationInfos';
 import type { GetStaticPropsContext } from 'next';
 

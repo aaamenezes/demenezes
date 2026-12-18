@@ -1,4 +1,4 @@
-import type { DatoBlock } from '@/types';
+import type { DatoBlock } from '@/types/post';
 
 export interface HandleBlockProps {
   record: DatoBlock;

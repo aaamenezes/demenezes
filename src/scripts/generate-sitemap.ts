@@ -1,4 +1,4 @@
-import type { SitemapItem } from '@/types';
+import type { SitemapItem } from '@/types/post';
 import fs from 'fs';
 
 const BASE_URL = 'https://demenezes.dev/';
